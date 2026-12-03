@@ -1,0 +1,35 @@
+{
+  "env": {
+    "PROOFHUB_API_KEY": "<set-in-env>",
+    "PROOFHUB_BASE_URL": "https://coditas.proofhub.com/api/v3"
+  },
+  "permissions": {
+    "allow": [
+      "ClaudeInChromeDomain(docs.google.com)",
+      "ClaudeInChromeDomain(drive.google.com)",
+      "ClaudeInChromeDomain(assets.uat.coditas.org)",
+      "mcp__claude-in-chrome__tabs_create_mcp",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "ClaudeInChromeDomain(uat-oneview.coditas.org)",
+      "ClaudeInChromeDomain(mail.google.com)",
+      "mcp__claude-in-chrome__javascript_tool",
+      "ClaudeInChromeDomain(localhost:5173)"
+    ],
+    "blockReadsOutsideWorkingDirectories": false
+  },
+  "model": "sonnet",
+  "effortLevel": "medium",
+  "modelSettings": {
+    "claude-sonnet-5": {
+      "effortLevel": "medium"
+    },
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "theme": "dark",
+  "switchModelsOnFlag": false
+}
